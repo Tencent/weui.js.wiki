@@ -1,1 +1,1 @@
-Welcome to the weui.js wiki!
+文档请看：https://github.com/weui/weui.js/blob/master/docs/README.md
