@@ -1,5 +1,5 @@
 #### 文档
-https://github.com/weui/weui.js/blob/master/docs/README.md
+https://github.com/Tencent/weui.js/blob/master/docs/README.md
 
 
 #### CDN
