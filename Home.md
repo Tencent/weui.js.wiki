@@ -3,6 +3,12 @@ https://github.com/Tencent/weui.js/blob/master/docs/README.md
 
 
 #### CDN
-https://res.wx.qq.com/open/libs/weuijs/1.1.3/weui.js
+WeUI 2.0 以上
+https://res.wx.qq.com/open/libs/weuijs/1.2.1/weui.js
 
-https://res.wx.qq.com/open/libs/weuijs/1.1.3/weui.min.js
+https://res.wx.qq.com/open/libs/weuijs/1.2.1/weui.min.js
+
+WeUI 1.0
+https://res.wx.qq.com/open/libs/weuijs/1.1.4/weui.js
+
+https://res.wx.qq.com/open/libs/weuijs/1.1.4/weui.min.js
